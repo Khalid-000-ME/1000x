@@ -1,0 +1,27 @@
+{
+  "name": "near_1000x",
+  "version": "1.0.0",
+  "license": "(MIT AND Apache-2.0)",
+  "type": "module",
+  "scripts": {
+    "build": "near-sdk-js build src/contract.ts build/hello_near.wasm",
+    "test": "$npm_execpath run build && ava -- ./build/hello_near.wasm",
+    "test1": "npm run build && ava -- ./build/hello_near.wasm",
+    "test-simple": "npm run build && node test-simple.js",
+    "test-wasm": "node test-wasm.js",
+    "test-debug": "npm run build && node --inspect-brk test-simple.js"
+    },
+  "dependencies": {
+    "near-sdk-js": "^2.0.0"
+  },
+  "devDependencies": {
+    "ava": "^6.4.1",
+    "near-workspaces": "^5.0.0",
+    "typescript": "^5.4.5"
+  },
+  "ava": {
+    "files": [
+      "sandbox-test/*.ava.js"
+    ]
+  }
+}

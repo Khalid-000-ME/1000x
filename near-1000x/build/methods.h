@@ -1,0 +1,5 @@
+DEFINE_NEAR_METHOD(add_bot)
+DEFINE_NEAR_METHOD(get_bot)
+DEFINE_NEAR_METHOD(list_bots)
+DEFINE_NEAR_METHOD(pause_bot)
+DEFINE_NEAR_METHOD(update_bot)
